@@ -1,0 +1,18 @@
+important stuff people should know
+
+(in general)
+these are peak : C, linux, nvim
+
+(about me)
+languages : python, C, javascript/typescript, C++, Java, Golang
+frameworks/libraries/tooling : cmake, raylib, windows.h, react, next, svelte, lang[graph+chain], flask, express
+
+things I made (highlights)
+
+(stuff you can use)
+wcmp - terminal-based music player for windows written in C, inspired by cmus, ultralight
+prom - a tool for prompt-templating on the commandline, written in Go
+
+(just cool)
+wireframe_renderer - 3d renderer supports any rendering arbitrary mesh, rotations, the works
+httpFromScratch - a multi-threaded static site server written in C (with windows.h)
